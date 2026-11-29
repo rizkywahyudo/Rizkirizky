@@ -120,7 +120,7 @@ function launchConfetti(){
 let audio = null;
 $("musicToggle").addEventListener("click", () => {
   if(!audio){
-    audio = new Audio("assets/music.mp3");
+    audio = new Audio("assets/lagu.mp3");
     audio.loop = true;
   }
   if(audio.paused){
