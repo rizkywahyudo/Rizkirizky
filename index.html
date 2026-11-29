@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4b0710">
+  <meta name="description" content="Undangan pernikahan Rizki & Rizky. Dengan penuh kebahagiaan, kami mengundang Anda untuk hadir.">
+  <title>Rizki & Rizky — Undangan Pernikahan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="top-progress" id="progress"></div>
+  <button class="music-toggle" id="musicToggle" aria-label="Kontrol musik" title="Musik latar">♫ <span>Musik</span></button>
+
+  <main>
+    <section class="cover" id="cover">
+      <div class="cover-inner">
+        <p class="eyebrow fade-in">UNDANGAN PERNIKAHAN</p>
+        <h1 class="couple-script fade-in delay-1">Rizki <span>&amp;</span> Rizky</h1>
+        <p class="cover-date fade-in delay-2" id="coverDate">— — —</p>
+
+        <div class="envelope-scene fade-in delay-2" id="envelopeScene">
+          <div class="flower flower-left" aria-hidden="true"><b>✿</b><i>✿</i><em>✿</em><span>✿</span></div>
+          <div class="envelope" id="envelope">
+            <div class="env-back"></div>
+            <div class="letter">
+              <span class="letter-small">THE WEDDING OF</span>
+              <strong>R <small>&amp;</small> R</strong>
+              <span class="letter-date" id="letterDate">SAVE THE DATE</span>
+            </div>
+            <div class="env-flap"></div>
+            <div class="env-front"></div>
+            <div class="wax-seal">R<span>&amp;</span>R</div>
+          </div>
+          <div class="flower flower-right" aria-hidden="true"><b>✿</b><i>✿</i><em>✿</em><span>✿</span></div>
+        </div>
+
+        <p class="guest-label fade-in delay-3">KEPADA YTH.</p>
+        <h2 class="guest-name fade-in delay-3" id="guestName">Tamu Undangan</h2>
+        <p class="cover-copy fade-in delay-3">Dengan penuh rasa syukur dan bahagia,<br>kami mengundang Anda untuk hadir di hari istimewa kami.</p>
+        <button class="open-button fade-in delay-4" id="openInvitation"><span>✉</span> BUKA UNDANGAN</button>
+        <p class="tap-hint">Ketuk untuk membuka undangan</p>
+      </div>
+      <div class="cover-bottom">A CELEBRATION OF LOVE</div>
+    </section>
+
+    <div class="invitation-content" id="invitationContent">
+      <section class="intro section-pad">
+        <div class="ornament">❧</div>
+        <p class="eyebrow">BISMILLAHIRRAHMANIRRAHIM</p>
+        <p class="intro-quote">“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu merasa tenteram di sampingnya.”</p>
+        <p class="verse">— QS. Ar-Rum: 21 —</p>
+        <p class="intro-text">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:</p>
+        <div class="names">
+          <div class="person">
+            <div class="portrait portrait-one">R</div>
+            <h2>Rizki</h2><p>Putra dari</p><p class="parent">Bapak [Nama Ayah]<br>&amp; Ibu [Nama Ibu]</p>
+          </div>
+          <div class="ampersand">&amp;</div>
+          <div class="person">
+            <div class="portrait portrait-two">R</div>
+            <h2>Rizky</h2><p>Putri dari</p><p class="parent">Bapak [Nama Ayah]<br>&amp; Ibu [Nama Ibu]</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="event-section section-pad" id="acara">
+        <div class="section-heading"><p class="eyebrow">SAVE THE DATE</p><h2>Hari Bahagia Kami</h2><span class="gold-line"></span></div>
+        <div class="countdown" id="countdown">
+          <div><strong id="days">00</strong><span>Hari</span></div><b>:</b>
+          <div><strong id="hours">00</strong><span>Jam</span></div><b>:</b>
+          <div><strong id="minutes">00</strong><span>Menit</span></div><b>:</b>
+          <div><strong id="seconds">00</strong><span>Detik</span></div>
+        </div>
+        <div class="event-cards">
+          <article class="event-card">
+            <div class="event-icon">❧</div><p class="eyebrow">AKAD NIKAH</p><h3>Sabtu</h3><p class="event-date" id="akadDate">12 Desember 2026</p>
+            <p class="event-time">08.00 WIB — Selesai</p><div class="gold-line"></div><p class="event-place">Lokasi acara<br><strong>[Nama Gedung / Masjid]</strong><br>[Alamat lengkap]</p>
+            <a class="outline-button" id="akadMap" href="https://maps.google.com" target="_blank" rel="noreferrer">LIHAT LOKASI ↗</a>
+          </article>
+          <article class="event-card">
+            <div class="event-icon">❧</div><p class="eyebrow">RESEPSI</p><h3>Sabtu</h3><p class="event-date" id="resepsiDate">12 Desember 2026</p>
+            <p class="event-time">11.00 — 14.00 WIB</p><div class="gold-line"></div><p class="event-place">Lokasi acara<br><strong>[Nama Gedung / Rumah]</strong><br>[Alamat lengkap]</p>
+            <a class="outline-button" id="resepsiMap" href="https://maps.google.com" target="_blank" rel="noreferrer">LIHAT LOKASI ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="story section-pad">
+        <div class="section-heading"><p class="eyebrow">OUR JOURNEY</p><h2>Kisah Kami</h2><span class="gold-line"></span></div>
+        <div class="timeline">
+          <article><span class="timeline-dot"></span><p class="eyebrow">PERTEMUAN</p><h3>Awal Cerita</h3><p>Semua berawal dari pertemuan sederhana yang perlahan menjadi cerita istimewa.</p></article>
+          <article><span class="timeline-dot"></span><p class="eyebrow">KOMITMEN</p><h3>Melangkah Bersama</h3><p>Dari waktu ke waktu, kami belajar saling memahami dan memilih untuk tumbuh bersama.</p></article>
+          <article><span class="timeline-dot"></span><p class="eyebrow">JANJI SUCI</p><h3>Menuju Selamanya</h3><p>Dengan doa dan restu keluarga, kami siap memulai babak baru kehidupan.</p></article>
+        </div>
+      </section>
+
+      <section class="gallery section-pad">
+        <div class="section-heading"><p class="eyebrow">OUR MOMENTS</p><h2>Galeri Bahagia</h2><span class="gold-line"></span><p class="section-note">Beberapa ruang kecil untuk menyimpan cerita kami.</p></div>
+        <div class="gallery-grid">
+          <div class="gallery-photo photo-a"><span>R</span></div><div class="gallery-photo photo-b"><span>&amp;</span></div><div class="gallery-photo photo-c"><span>R</span></div>
+        </div>
+        <p class="gallery-hint">Ganti kotak foto ini dengan foto prewedding Anda di folder <code>assets</code>.</p>
+      </section>
+
+      <section class="rsvp-section section-pad" id="rsvp">
+        <div class="section-heading"><p class="eyebrow">KONFIRMASI KEHADIRAN</p><h2>RSVP</h2><span class="gold-line"></span><p class="section-note">Mohon konfirmasi kehadiran Anda.</p></div>
+        <form class="rsvp-form" id="rsvpForm">
+          <label>Nama lengkap<input type="text" id="rsvpName" placeholder="Nama Anda" required></label>
+          <label>Jumlah tamu<select id="rsvpCount"><option>1 orang</option><option>2 orang</option><option>3 orang</option><option>4 orang</option></select></label>
+          <label>Konfirmasi<select id="rsvpStatus"><option value="Hadir">InsyaAllah hadir</option><option value="Tidak hadir">Maaf, belum bisa hadir</option></select></label>
+          <label>Ucapan &amp; doa<textarea id="rsvpMessage" rows="3" placeholder="Tuliskan ucapan terbaik Anda..."></textarea></label>
+          <button type="submit" class="open-button">KIRIM KONFIRMASI ↗</button>
+          <p class="form-note">Tombol ini akan membuka WhatsApp. Atur nomor tujuan di <code>script.js</code>.</p>
+        </form>
+      </section>
+
+      <section class="gift section-pad">
+        <div class="section-heading"><p class="eyebrow">TANDA KASIH</p><h2>Wedding Gift</h2><span class="gold-line"></span></div>
+        <p class="gift-copy">Doa restu Anda merupakan hadiah terindah bagi kami. Namun apabila ingin berbagi tanda kasih, dapat melalui:</p>
+        <div class="bank-card"><span class="eyebrow">BANK TRANSFER</span><h3>[Nama Bank]</h3><strong id="accountNumber">0000000000</strong><p>a.n. Rizki / Rizky</p><button class="outline-button" id="copyAccount">SALIN NOMOR REKENING</button></div>
+      </section>
+
+      <section class="closing section-pad">
+        <div class="ornament">❧</div><p class="eyebrow">TERIMA KASIH</p><h2>Merupakan suatu kehormatan<br>bagi kami apabila Anda berkenan hadir.</h2>
+        <p>Atas doa, restu, dan kehadiran Anda, kami ucapkan terima kasih.</p>
+        <h3 class="couple-script">Rizki <span>&amp;</span> Rizky</h3>
+        <p class="closing-date" id="closingDate">12 · 12 · 2026</p>
+      </section>
+      <footer>MADE WITH LOVE · RIZKI &amp; RIZKY</footer>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
